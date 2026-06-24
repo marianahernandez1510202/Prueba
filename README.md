@@ -1,7 +1,7 @@
 # Coescaling Consulting plataforma de capacitaciones
 
 Prueba técnica 
-## ¿Qué hace el proyecto?
+## ¿Qué hace ?
 
 Página web estática que presenta el catálogo de capacitaciones de Coescaling. Cada capacitación muestra:
 - Nombre del instructor 
